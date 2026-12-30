@@ -37,7 +37,9 @@ const WHATSAPP_BOLETO_NUMBER = '5513996104848';
 const TOKEN_KEY = 'gts_cliente_token';
 
 function getApiUrl() {
-  const raw = process.env.EXPO_PUBLIC_API_URL || 'http://192.168.15.69:5001';
+  const raw =
+    process.env.EXPO_PUBLIC_API_URL ||
+    (__DEV__ ? 'http://192.168.15.155:5001' : 'https://backend-app-yq0o.onrender.com');
   return raw.trim().replace(/\/+$/, '');
 }
 
